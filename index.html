@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Duck Pal math</title>
+<meta name="claude:search" content="A virtual pet game for kids in a blocky isometric 3D world, similar to Crossy Road with Tamagotchi care. Hatch an egg, raise a duck whose shape and color depend on its care, earn coins with math questions using counting blocks, memory cards and speed rounds, then spend them on food, toys, houses, trips and college.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Duck Pal"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#8fdcf0">
+<!--pwa--><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><!--/pwa-->
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="game" class="title"><canvas id="c" aria-label="Your duck's block world. Tap the ground to walk."></canvas>
+ <div class="bub" id="bub" role="status"></div><div class="bub" id="bub2" hidden></div>
+ <div class="tl" id="tl"><div class="nm"><span id="title">Mystery egg</span><div class="xp"><em id="duckLv">Lv 1</em><i class="grow"><b id="growth"></b></i></div></div><div class="needs" id="needs"></div></div>
+ <div class="tr"><div class="coins" id="purse" role="status" aria-label="Coins"><span id="ci"></span><span id="coins">0</span></div><button class="sq" id="rot" aria-label="Turn the view"></button><button class="sq" id="pause" aria-label="Pause"></button></div>
+ <button id="side" hidden></button><button id="try" hidden></button>
+ <div class="bar" id="bar"></div>
+ <section id="sheet" hidden aria-label="Shop"><div id="tabs"></div><button class="x" id="shut" aria-label="Close shop">×</button><div id="items"></div></section>
+ <section id="math" hidden aria-label="Math">
+  <div id="mtop"><div id="pips"></div><div id="clock" hidden><i></i></div><button id="stop">Stop</button></div>
+  <div id="q"></div><div id="cards" hidden></div><div id="touch" hidden></div>
+  <div id="kp"></div>
+  <div id="mbot"><p id="tip" role="status"></p><svg id="line" viewBox="0 0 600 100" aria-hidden="true"></svg><div id="help"></div></div>
+ </section>
+ <div id="hello"><h1 aria-label="Duck Pal"><span aria-hidden="true"><i>D</i><i>U</i><i>C</i><i>K</i></span><span aria-hidden="true"><i>P</i><i>A</i><i>L</i></span></h1><button class="go" id="play" disabled>Loading...</button><p id="wait"></p></div>
+ <div class="win" id="win" role="dialog" hidden></div>
+ <div id="toast" role="status" hidden></div>
+ <div id="calm" class="full" hidden></div>
+ <div id="pz" class="full" hidden></div>
+ <div id="wipe" hidden></div><div id="flash" hidden></div>
+ <div id="adult" hidden></div>
+ <input type="file" id="file" accept=".json,.txt,application/json,text/plain" hidden aria-label="Save file">
+</div>
+<script src="three.min.js"></script><script src="icons.js"></script><script src="state.js"></script><script src="sound.js"></script><script src="world.js"></script><script src="report.js"></script><script src="game.js"></script>
+</body></html>
