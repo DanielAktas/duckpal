@@ -9,6 +9,9 @@ h2,h3,p{margin:0}button{font:inherit;font-weight:700;color:inherit;border:0;curs
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
 [hidden]{display:none!important}svg{display:block}
 #game{position:relative;height:100%;overflow:hidden}
+/* iPad Home Screen app: iOS can start the page one status bar too short, which leaves a strip at the bottom. A page of 100vh makes it grow to the full screen.
+   The game itself follows the real visible height (--vh, set in game.js), so no button is ever cut off. The extra top space keeps the name clear of the status bar. */
+@media (display-mode:standalone),(display-mode:fullscreen){html,body{height:100vh}body{position:relative;inset:auto}#game{height:var(--vh,100%)}:root{--t:calc(env(safe-area-inset-top,0px) + 12px)}}
 #c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
 .tl,.tr,.bar,.win{position:absolute}
 .tl{left:var(--l);top:calc(12px + var(--t));display:flex;flex-direction:column;gap:8px;align-items:flex-start}

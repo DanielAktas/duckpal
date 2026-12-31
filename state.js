@@ -1,4 +1,4 @@
-const VERSION='Beta 8';
+const VERSION='Beta 9';
 /* Saved data, shop lists, growth, and the math ladder.
    RULE: never rename KEY, item ids, or saved fields. Add new ones with a default in fresh(). Old saves must keep loading. */
 const KEY='duckpal1',$=i=>document.getElementById(i),R=n=>Math.floor(Math.random()*n),pick=a=>a[R(a.length)],clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
